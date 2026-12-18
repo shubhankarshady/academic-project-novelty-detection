@@ -10,4 +10,8 @@ models/*.bin
 
 # SQLite temporary journal files
 *.db-shm
-*.db-wal
+*.db-wal
+
+# Microsoft Office / Excel temporary lock files
+~$*
+
